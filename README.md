@@ -15,7 +15,7 @@
 
 ## Stats
 
-![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=szka0x8&hide_progress=false&theme=radical&langs_count=6&cache_seconds=14400&hide=nsis,cmake,batchfile)
+![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=szka0x8&hide_progress=false&theme=aura&langs_count=6&cache_seconds=14400&hide=nsis,cmake,batchfile)
 ---
 
 #### Spotify
