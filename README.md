@@ -23,10 +23,10 @@ building **crmnl**: cross-platform ui + scripting framework for game tooling
 
 ### ♱ languages
 
-<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=szka0x8&layout=compact&card_width=460&langs_count=6&cache_seconds=14400&hide=nsis,cmake,batchfile&bg_color=181818&title_color=ffffff&text_color=b3b3b3&hide_border=true&hide_title=true&border_radius=10" alt="languages"/>
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=szka0x8&layout=compact&card_width=400&langs_count=6&cache_seconds=14400&hide=nsis,cmake,batchfile&bg_color=000000&title_color=ffffff&text_color=b3b3b3&border_color=2a2a2a&hide_title=true&border_radius=10" alt="languages"/>
 
 ### ♱ listening
 
-<a href="https://spotify-github-profile.kittinanx.com/api/view?uid=00gwq6d07saitnigmuuv9tq37&redirect=true">
-  <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=00gwq6d07saitnigmuuv9tq37&cover_image=true&theme=spotify-embed&show_offline=false&background_color=121212&interchange=false&profanity=false&hide_remaster=false&mode=dark&bar_color=53b14f&bar_color_cover=false" alt="spotify"/>
+<a href="https://www.last.fm/user/szkazz">
+  <img src="https://lastfm-recently-played.jeffreyca.workers.dev/svg?user=szkazz&count=1&bg_color=000000" alt="listening"/>
 </a>
