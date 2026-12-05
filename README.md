@@ -1,4 +1,3 @@
-
 - low-level development & reverse engineering enthusiast
 - occasional webdev
 - working on crmnl: cross-platform ui + scripting framework for game tooling
@@ -10,13 +9,17 @@
 
 #### Tools
 
-[![Tools](https://skillicons.dev/icons?i=vscode,visualstudio)](https://skillicons.dev)
+[![Tools](https://skillicons.dev/icons?i=vscode,visualstudio,cmake,git,windows)](https://skillicons.dev)
+
+![IDA Pro](https://img.shields.io/badge/IDA_Pro-242938?style=for-the-badge)
+![x64dbg](https://img.shields.io/badge/x64dbg-242938?style=for-the-badge)
+![ReClass.NET](https://img.shields.io/badge/ReClass.NET-242938?style=for-the-badge)
 
 ---
 
 ## Stats
 
-![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=szka0x8&hide_progress=false&theme=aura&langs_count=6&cache_seconds=14400&hide=nsis,cmake,batchfile)
+![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=szka0x8&hide_progress=false&langs_count=6&cache_seconds=14400&hide=nsis,cmake,batchfile&bg_color=181818&title_color=ffffff&text_color=b3b3b3&hide_border=true&border_radius=10)
 
 ---
 
