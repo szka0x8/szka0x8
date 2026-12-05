@@ -1,32 +1,32 @@
-- low-level development & reverse engineering enthusiast
-- occasional webdev
-- working on crmnl: cross-platform ui + scripting framework for game tooling
-- made [crmnlStremio](https://github.com/szka0x8/crmnl-stremio): stremio desktop with mpv, themes, library folders and discord presence
+### 𓆩♱𓆪
 
-## Tech Stack
+low-level dev ⋆ reverse engineer ⋆ occasional webdev  
+building **crmnl**: cross-platform ui + scripting framework for game tooling
 
-[![Tech Stack](https://skillicons.dev/icons?i=c,cpp,wasm,lua,svelte)](https://skillicons.dev)
+### ♱ stack
 
-#### Tools
+![C](https://img.shields.io/badge/C-000000?style=for-the-badge&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C++-000000?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Lua](https://img.shields.io/badge/Lua-000000?style=for-the-badge&logo=lua&logoColor=white)
+![WebAssembly](https://img.shields.io/badge/WASM-000000?style=for-the-badge&logo=webassembly&logoColor=white)
+![Svelte](https://img.shields.io/badge/Svelte-000000?style=for-the-badge&logo=svelte&logoColor=white)
 
-[![Tools](https://skillicons.dev/icons?i=vscode,visualstudio,cmake,git,windows)](https://skillicons.dev)
+### ♱ tools
 
-![IDA Pro](https://img.shields.io/badge/IDA_Pro-242938?style=for-the-badge)
-![x64dbg](https://img.shields.io/badge/x64dbg-242938?style=for-the-badge)
-![ReClass.NET](https://img.shields.io/badge/ReClass.NET-242938?style=for-the-badge)
+![Visual Studio](https://img.shields.io/badge/Visual_Studio-000000?style=for-the-badge)
+![VS Code](https://img.shields.io/badge/VS_Code-000000?style=for-the-badge)
+![CMake](https://img.shields.io/badge/CMake-000000?style=for-the-badge)
+![Git](https://img.shields.io/badge/Git-000000?style=for-the-badge)
+![IDA Pro](https://img.shields.io/badge/IDA_Pro-000000?style=for-the-badge)
+![x64dbg](https://img.shields.io/badge/x64dbg-000000?style=for-the-badge)
+![ReClass.NET](https://img.shields.io/badge/ReClass.NET-000000?style=for-the-badge)
 
----
+### ♱ languages
 
-## Stats
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=szka0x8&layout=compact&card_width=460&langs_count=6&cache_seconds=14400&hide=nsis,cmake,batchfile&bg_color=181818&title_color=ffffff&text_color=b3b3b3&hide_border=true&hide_title=true&border_radius=10" alt="languages"/>
 
-![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=szka0x8&hide_progress=false&langs_count=6&cache_seconds=14400&hide=nsis,cmake,batchfile&bg_color=181818&title_color=ffffff&text_color=b3b3b3&hide_border=true&border_radius=10)
+### ♱ listening
 
----
-
-#### Spotify
-
-[![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=00gwq6d07saitnigmuuv9tq37&cover_image=true&theme=spotify-embed&show_offline=false&background_color=121212&interchange=false&profanity=false&hide_remaster=false&mode=dark&bar_color=53b14f&bar_color_cover=false)](https://spotify-github-profile.kittinanx.com/api/view?uid=00gwq6d07saitnigmuuv9tq37&redirect=true)
-
----
-
-<img src="https://imgur.com/aEV636R.png" alt="banner"/>
+<a href="https://spotify-github-profile.kittinanx.com/api/view?uid=00gwq6d07saitnigmuuv9tq37&redirect=true">
+  <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=00gwq6d07saitnigmuuv9tq37&cover_image=true&theme=spotify-embed&show_offline=false&background_color=121212&interchange=false&profanity=false&hide_remaster=false&mode=dark&bar_color=53b14f&bar_color_cover=false" alt="spotify"/>
+</a>
