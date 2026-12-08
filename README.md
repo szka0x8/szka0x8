@@ -5,7 +5,13 @@
 ### 𓆩♱𓆪
 
 low-level dev ⋆ reverse engineer ⋆ occasional webdev  
-building **crmnl**: cross-platform ui + scripting framework for game tooling
+making windows tools and game tooling under **crmnl**
+
+### ♱ crmnl
+
+⋆ [crmnl](https://github.com/szka0x8/crmnl) game overlay, lua scripting and memory tools<br>
+⋆ [crmnlStremio](https://github.com/szka0x8/crmnl-stremio) stremio desktop with themes, mods and library folders<br>
+⋆ [crmnl-backup](https://github.com/szka0x8/crmnl-backup) backup tool for windows resets
 
 ### ♱ stack
 
