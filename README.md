@@ -1,3 +1,7 @@
+<p align="left">
+  <img src="crmnl-banner.png" alt="crmnl" width="420" />
+</p>
+
 ### 𓆩♱𓆪
 
 low-level dev ⋆ reverse engineer ⋆ occasional webdev  
