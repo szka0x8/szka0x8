@@ -33,7 +33,7 @@ making windows tools and game tooling under **crmnl**
 
 ### ♱ languages
 
-<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=szka0x8&layout=compact&card_width=400&langs_count=6&cache_seconds=14400&hide=nsis,cmake,batchfile,javascript,python,css,typescript,html&bg_color=000000&title_color=ffffff&text_color=b3b3b3&border_color=2a2a2a&hide_title=true&border_radius=10" alt="languages"/>
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=szka0x8&layout=compact&card_width=400&langs_count=6&size_weight=0.5&count_weight=0.5&cache_seconds=14400&hide=nsis,cmake,batchfile,javascript,python,css,typescript,html,assembly&bg_color=000000&title_color=ffffff&text_color=b3b3b3&border_color=2a2a2a&hide_title=true&border_radius=10" alt="languages"/>
 
 ### ♱ listening
 
